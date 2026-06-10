@@ -1,5 +1,7 @@
 import java.util.Scanner;
 
+// Задание 1, вариант 2 
+
 public class EmployeeCounter {
 
     public static int countEmployees(boolean[] visitors) {
